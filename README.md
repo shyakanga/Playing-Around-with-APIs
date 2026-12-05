@@ -5,6 +5,7 @@ NOTE: "git checkout main" then "git pull --prune" then "git branch -d feature-br
 An app that helps you find a company's financial info + their insider trading transaction (Finnhub) and combines it with data from prediction markets (Polymarket)
 
 Live site: https://shyaka.tech
+Quick Video Walkthrough: https://youtu.be/Q-bKHp5cEhk
 
 ## APIs Used
 Finnhub: Company's profile, insider traditing transactions, it requires a key which you must add in your .env file if you are going to run this locally!
@@ -33,7 +34,7 @@ Load Balancer (HAProxy, round robin and ssl) to HTTP:80 -> Nginx on web-01 and w
 
 ## Configuration 
 
-Note: Most of the work was done while doing intranet projects, it were things like setting up both web servers, giving them custom headers, adding A records for their repective subdomains (including the load balancer in this case). For the load balancer it was: getting a certificate for https and configuring its ssl termination, and setting up the round robin for splitting the requests to both webservers!
+**Note**: Most of the work was done while doing intranet projects, it were things like setting up both web servers, giving them custom headers, adding A records for their repective subdomains (including the load balancer in this case). For the load balancer it was: getting a certificate for https and configuring its ssl termination, and setting up the round robin for splitting the requests to both webservers!
 
 Web 01: http://web-01.shyaka.tech
 Web 02: http://web-02.shyaka.tech
@@ -77,8 +78,6 @@ sudo service nginx reload
 **On the Load Balancer**
 
 ```haproxy
-
-##add the sl
 
 frontend http_in
     bind *80:
