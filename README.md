@@ -8,9 +8,9 @@ Live site: https://shyaka.tech
 Quick Video Walkthrough: https://youtu.be/Q-bKHp5cEhk
 
 ## APIs Used
-Finnhub: Company's profile, insider traditing transactions, it requires a key which you must add in your .env file if you are going to run this locally!
+[Finnhub](https://finnhub.io/docs/api): Company's profile, insider traditing transactions, it requires a key which you must add in your .env file if you are going to run this locally!
 
-Polymarket: Used to get active events and their details, doesn't require a key.
+[Polymarket](https://docs.polymarket.com/api-reference/events/list-events): Used to get active events and their details, doesn't require a key.
 
 ## Running locally
 You must have python installed, ttyd and a Finnhub API key
